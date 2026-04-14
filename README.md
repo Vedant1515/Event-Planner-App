@@ -7,17 +7,6 @@
 
 Event Planner is a personal event management Android application built entirely in Java. The application allows users to create, view, edit, and delete upcoming personal events across five categories: Work, Social, Travel, Health, and Other. All data is stored locally on the device using the Room Persistence Library, meaning the application works completely offline with no internet connection required.
 
----
-
-## Student Information
-
-- **Student Name:** [Your Name]
-- **Student ID:** [Your ID]
-- **Unit:** SIT708 - Mobile Application Development
-- **Task:** Task 3.1
-
----
-
 ## Features
 
 - Add new events with a title, category, location, date, and time
