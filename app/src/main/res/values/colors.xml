@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#5C6BC0</color>
+    <color name="colorPrimaryDark">#3949AB</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="background">#F0F2F5</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="category_work">#5C6BC0</color>
+    <color name="category_social">#EC407A</color>
+    <color name="category_travel">#26A69A</color>
+    <color name="category_health">#66BB6A</color>
+    <color name="category_other">#FFA726</color>
+</resources>
